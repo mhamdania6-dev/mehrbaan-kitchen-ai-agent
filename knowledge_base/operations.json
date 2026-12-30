@@ -1,0 +1,47 @@
+{
+  "opening_hours": {
+    "monday": {"open": "12:00", "close": "23:00"},
+    "tuesday": {"open": "12:00", "close": "23:00"},
+    "wednesday": {"open": "12:00", "close": "23:00"},
+    "thursday": {"open": "12:00", "close": "23:00"},
+    "friday": {"open": "14:00", "close": "23:00"},
+    "saturday": {"open": "12:00", "close": "23:00"},
+    "sunday": {"open": "12:00", "close": "23:00"}
+  },
+  "delivery": {
+    "enabled": true,
+    "minimum_order": 800,
+    "maximum_quantity_per_item": 20,
+    "last_delivery_order": "22:15",
+    "areas": [
+      {
+        "area": "Gulshan-e-Iqbal",
+        "fee": 100,
+        "estimated_minutes": "25-40"
+      },
+      {
+        "area": "Gulistan-e-Johar",
+        "fee": 150,
+        "estimated_minutes": "30-45"
+      },
+      {
+        "area": "PECHS",
+        "fee": 200,
+        "estimated_minutes": "35-50"
+      },
+      {
+        "area": "Federal B Area",
+        "fee": 200,
+        "estimated_minutes": "35-55"
+      }
+    ],
+    "unsupported_area_policy": "We currently deliver only to the listed areas. Contact management for other locations."
+  },
+  "dine_in": {
+    "enabled": true,
+    "parking": "Free customer parking, subject to availability."
+  },
+  "reservation": {
+    "last_start_time": "21:30"
+  }
+}

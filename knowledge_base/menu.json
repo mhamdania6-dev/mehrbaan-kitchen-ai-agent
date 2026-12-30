@@ -1,0 +1,220 @@
+{
+  "menu_version": "1.0",
+  "currency": "PKR",
+  "prices_include_tax": true,
+  "categories": [
+    {
+      "category_id": "ST",
+      "name": "Starters",
+      "items": [
+        {
+          "item_id": "ST01",
+          "name": "Chicken Reshmi Rolls",
+          "description": "Four crispy rolls filled with seasoned chicken.",
+          "price": 600,
+          "allergens": ["gluten", "dairy"],
+          "available": true
+        },
+        {
+          "item_id": "ST02",
+          "name": "Crispy Masala Fries",
+          "description": "Golden fries tossed with house masala.",
+          "price": 400,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "ST03",
+          "name": "Chicken Cheese Bites",
+          "description": "Six bite-sized chicken and cheese snacks.",
+          "price": 750,
+          "allergens": ["dairy", "gluten", "egg"],
+          "available": true
+        },
+        {
+          "item_id": "ST04",
+          "name": "Fresh Garden Salad",
+          "description": "Fresh seasonal vegetables with house dressing.",
+          "price": 450,
+          "allergens": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "category_id": "MN",
+      "name": "Main Course",
+      "items": [
+        {
+          "item_id": "MN01",
+          "name": "Chicken White Karahi",
+          "description": "Creamy chicken karahi prepared with traditional spices.",
+          "price": 1650,
+          "allergens": ["dairy"],
+          "available": true
+        },
+        {
+          "item_id": "MN02",
+          "name": "Beef Peshawari Karahi",
+          "description": "Traditional beef karahi with tomatoes and green chillies.",
+          "price": 2400,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "MN03",
+          "name": "Special Chicken Biryani",
+          "description": "Aromatic chicken biryani served as a single portion.",
+          "price": 600,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "MN04",
+          "name": "Daal Tadka",
+          "description": "Yellow lentils finished with a traditional spice tempering.",
+          "price": 650,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "MN05",
+          "name": "Chicken Handi",
+          "description": "Slow-cooked chicken in a rich traditional gravy.",
+          "price": 1550,
+          "allergens": ["dairy"],
+          "available": true
+        },
+        {
+          "item_id": "MN06",
+          "name": "Beef Chapli Burger",
+          "description": "Beef chapli kebab served in a burger bun with fries.",
+          "price": 950,
+          "allergens": ["gluten", "egg"],
+          "available": true
+        },
+        {
+          "item_id": "MN07",
+          "name": "Vegetable Chow Mein",
+          "description": "Stir-fried noodles with seasonal vegetables.",
+          "price": 850,
+          "allergens": ["gluten", "soy"],
+          "available": true
+        }
+      ]
+    },
+    {
+      "category_id": "BBQ",
+      "name": "Barbecue",
+      "items": [
+        {
+          "item_id": "BBQ01",
+          "name": "Chicken Malai Tikka",
+          "description": "Four pieces of creamy chicken tikka.",
+          "price": 750,
+          "allergens": ["dairy"],
+          "available": true
+        },
+        {
+          "item_id": "BBQ02",
+          "name": "Beef Seekh Kebab",
+          "description": "Four traditional beef seekh kebabs.",
+          "price": 1000,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "BBQ03",
+          "name": "Chicken Bihari Boti",
+          "description": "Tender marinated chicken pieces prepared over charcoal.",
+          "price": 900,
+          "allergens": ["dairy"],
+          "available": true
+        }
+      ]
+    },
+    {
+      "category_id": "BR",
+      "name": "Breads",
+      "items": [
+        {
+          "item_id": "BR01",
+          "name": "Tandoori Roti",
+          "description": "Fresh traditional tandoori bread.",
+          "price": 50,
+          "allergens": ["gluten"],
+          "available": true
+        },
+        {
+          "item_id": "BR02",
+          "name": "Garlic Naan",
+          "description": "Fresh naan topped with garlic and butter.",
+          "price": 200,
+          "allergens": ["gluten", "dairy"],
+          "available": true
+        }
+      ]
+    },
+    {
+      "category_id": "DS",
+      "name": "Desserts",
+      "items": [
+        {
+          "item_id": "DS01",
+          "name": "Shahi Tukray",
+          "description": "Traditional bread pudding with sweetened milk.",
+          "price": 400,
+          "allergens": ["dairy", "gluten", "nuts"],
+          "available": true
+        },
+        {
+          "item_id": "DS02",
+          "name": "Matka Kheer",
+          "description": "Traditional rice pudding served in a clay pot.",
+          "price": 350,
+          "allergens": ["dairy", "nuts"],
+          "available": true
+        }
+      ]
+    },
+    {
+      "category_id": "DR",
+      "name": "Drinks",
+      "items": [
+        {
+          "item_id": "DR01",
+          "name": "Mango Lassi",
+          "description": "Chilled mango yogurt drink.",
+          "price": 350,
+          "allergens": ["dairy"],
+          "available": true
+        },
+        {
+          "item_id": "DR02",
+          "name": "Mint Lemonade",
+          "description": "Fresh lemon drink with mint.",
+          "price": 300,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "DR03",
+          "name": "Soft Drink 345ml",
+          "description": "Chilled bottled soft drink.",
+          "price": 160,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "item_id": "DR04",
+          "name": "Mineral Water 500ml",
+          "description": "Bottled mineral water.",
+          "price": 100,
+          "allergens": [],
+          "available": true
+        }
+      ]
+    }
+  ],
+  "allergen_notice": "The kitchen handles common allergens including dairy, gluten, nuts, egg and soy. Cross-contact may occur. No dish is guaranteed allergen-free."
+}

@@ -1,0 +1,33 @@
+{
+  "restaurant_id": "MEHRBAAN-001",
+  "name": "Mehrbaan Kitchen",
+  "category": "Pakistani Family Restaurant",
+  "description": "A fictional Pakistani family restaurant serving traditional Pakistani cuisine, barbecue, and selected continental dishes.",
+  "location": {
+    "city": "Karachi",
+    "area": "Gulshan-e-Iqbal",
+    "address": "Plot 25, Block 7, University Road, Gulshan-e-Iqbal, Karachi, Pakistan",
+    "note": "Fictional address created for this academic project."
+  },
+  "services": [
+    "Dine-in",
+    "Table reservations",
+    "Home delivery"
+  ],
+  "food_preferences": {
+    "halal_food": true,
+    "vegetarian_options": true,
+    "alcohol_served": false
+  },
+  "payment_methods": [
+    "Cash at restaurant",
+    "Card at restaurant",
+    "Cash on delivery"
+  ],
+  "contact": {
+    "phone": "021-00000000",
+    "email": "info@mehrbaankitchen.example"
+  },
+  "currency": "PKR",
+  "timezone": "Asia/Karachi"
+}

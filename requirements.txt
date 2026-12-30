@@ -1,0 +1,6 @@
+pydantic-ai[groq]>=2.84
+streamlit>=1.50
+python-dotenv
+email-validator
+tzdata
+pytest

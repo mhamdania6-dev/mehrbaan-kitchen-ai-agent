@@ -1,0 +1,52 @@
+{
+  "orders": {
+    "confirmation_required": true,
+    "save_only_after_confirmation": true,
+    "cancellation_window_minutes": 5,
+    "required_customer_fields": [
+      "name",
+      "email",
+      "items",
+      "quantity",
+      "delivery_address"
+    ],
+    "required_order_summary": [
+      "items",
+      "quantities",
+      "subtotal",
+      "delivery_fee",
+      "total",
+      "delivery_address"
+    ]
+  },
+  "dine_in_preorder": {
+    "enabled": true,
+    "requires_confirmed_reservation": true,
+    "delivery_fee": 0,
+    "minimum_order": 0
+  },
+  "reservations": {
+    "duration_minutes": 90,
+    "advance_booking_days": 30,
+    "hold_after_start_minutes": 15,
+    "cancellation_notice_hours": 2,
+    "booking_fee": 0,
+    "prevent_overlapping_bookings": true,
+    "assign_smallest_suitable_table": true,
+    "suggest_alternative_if_unavailable": true
+  },
+  "complaints": {
+    "valid_order_id_required": true,
+    "reporting_window_hours": 24,
+    "review_time_working_days": 2,
+    "agent_can_approve_refunds": false,
+    "agent_can_approve_discounts": false,
+    "agent_can_promise_free_items": false
+  },
+  "general": {
+    "do_not_invent_information": true,
+    "protect_customer_information": true,
+    "refuse_unrelated_requests": true,
+    "refer_unknown_questions_to_management": true
+  }
+}
